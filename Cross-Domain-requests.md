@@ -1,4 +1,4 @@
-## Cross-Domain requests in Javascript
+## Cross-Domain requests
 * [Cross-Domain requests in Javascript(MDN)](https://jvaneyck.wordpress.com/2014/01/07/cross-domain-requests-in-javascript/)
 * [Same-origin policy(MDN)](https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy)
 
