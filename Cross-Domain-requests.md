@@ -1,10 +1,18 @@
 ## Cross-Domain requests
+
+## Blogs
 * [Cross-Domain requests in Javascript(MDN)](https://jvaneyck.wordpress.com/2014/01/07/cross-domain-requests-in-javascript/)
+
+## topics on MDN 
 * [Same-origin policy(MDN)](https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy)
-
-
-* [Cross-Domain requests in Javascript (github)](https://github.com/jovaneyck/CrossDomainRequestsInJavascript)
 * [Cross-Origin Resource Sharing](https://www.w3.org/TR/cors/)
+
+## Repositories on Github
+* [Cross-Domain requests in Javascript (github)](https://github.com/jovaneyck/CrossDomainRequestsInJavascript)
+* [jQuery-cross-domain-requests](https://github.com/IonicaBizau/jQuery-cross-domain-requests)
+
+
+
 
 ##Topics on StackOverflow
 * [Cross-Domain Request without CORS or JSONP (stackoverflow)](http://stackoverflow.com/questions/27139725/cross-domain-request-without-cors-or-jsonp)
@@ -21,4 +29,4 @@
 * 
 
 
-## [ Express Fast, unopinionated, minimalist web framework for Node.js ](http://expressjs.com/)
+### [ Express Fast, unopinionated, minimalist web framework for Node.js ](http://expressjs.com/)
