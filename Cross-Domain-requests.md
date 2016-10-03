@@ -12,8 +12,7 @@
 * [jQuery-cross-domain-requests](https://github.com/IonicaBizau/jQuery-cross-domain-requests)
 
 
-
-
+ 
 ##Topics on StackOverflow
 * [Cross-Domain Request without CORS or JSONP (stackoverflow)](http://stackoverflow.com/questions/27139725/cross-domain-request-without-cors-or-jsonp)
 * [javascript cross domain without jsonp and proxy](http://stackoverflow.com/questions/9700323/javascript-cross-domain-without-jsonp-and-proxy)
@@ -35,7 +34,17 @@
 
 * [JavaScript: Use a Web Proxy for Cross-Domain XMLHttpRequest Calls](https://developer.yahoo.com/javascript/howto-proxy.html)
 * [Cross-domain requests with jQuery](http://james.padolsey.com/javascript/cross-domain-requests-with-jquery/)
-* 
-* 
-* 
-* 
+* [Pass Through Cross Domain Proxies with jQuery](http://ryankirkman.com/2012/03/30/pass-through-cross-domain-proxy-jquery.html)
+* [Working With and Around the Same-Origin Policy](https://www.sitepoint.com/working-around-origin-policy/) 
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+
