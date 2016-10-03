@@ -23,10 +23,19 @@
 * [jQuery AJAX cross domain](http://stackoverflow.com/questions/3506208/jquery-ajax-cross-domain?rq=1)
 * [“Thinking in AngularJS” if I have a jQuery background? ](http://stackoverflow.com/questions/14994391/thinking-in-angularjs-if-i-have-a-jquery-background?rq=1)
 * [How can I get jQuery to perform a synchronous, rather than asynchronous, Ajax request?](http://stackoverflow.com/questions/133310/how-can-i-get-jquery-to-perform-a-synchronous-rather-than-asynchronous-ajax-re?noredirect=1&lq=1)
-* 
-* 
-* 
-* 
+* [Loading cross domain html page with AJAX](http://stackoverflow.com/questions/15005500/loading-cross-domain-html-page-with-ajax)
+* [javascript cross domain without jsonp and proxy](http://stackoverflow.com/questions/9700323/javascript-cross-domain-without-jsonp-and-proxy)
+*  
+*  
+*  
 
 
 ### [ Express Fast, unopinionated, minimalist web framework for Node.js ](http://expressjs.com/)
+
+
+* [JavaScript: Use a Web Proxy for Cross-Domain XMLHttpRequest Calls](https://developer.yahoo.com/javascript/howto-proxy.html)
+* [Cross-domain requests with jQuery](http://james.padolsey.com/javascript/cross-domain-requests-with-jquery/)
+* 
+* 
+* 
+* 
